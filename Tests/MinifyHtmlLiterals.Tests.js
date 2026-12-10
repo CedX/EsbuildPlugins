@@ -18,7 +18,7 @@ describe("minifyHtmlLiterals", () => {
 		});
 
 		const [{contents}] = bundle.outputFiles;
-		const actual = Buffer.from(contents).toString();
+		const actual = String(Buffer.from(contents));
 		const expected = `
 			// Resources/HtmlTemplate.js
 			import { html } from "lit";
